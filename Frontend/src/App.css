@@ -1,0 +1,207 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+
+.Loginpage {
+  /* Styles for the login page container */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 85vh;
+  /* background-color: #f0f0f0; */
+  background-image: url(assest/pic1.webp);
+  background-size: cover;
+}
+
+.Loginpage h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.Loginpage form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.Loginpage input {
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.Loginpage button {
+  padding: 0.8rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.Loginpage button:hover {
+  background-color: #0056b3;
+}
+
+.navbar {
+  background-color: #333;
+  gap: 2rem;
+  color: white;
+  padding: 0.1rem;
+  background-image: url(assest/pic1.webp);
+  background-size: cover;
+  border-bottom: 2px solid hsl(81, 100%, 50%);
+  border-radius: 10px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+.navbar button {
+  background: blue;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px 30px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+.navbar button:hover{
+  background: darkblue;
+}
+.navbar img {
+  height: 40px;
+  margin-right: 900px;
+  border-radius: 30px;
+}
+.Singuppage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 85vh;
+  /* background-color: #f0f0f0; */
+  background-attachment: fixed;
+  background-image: url(assest/pic1.webp);
+  background-size: cover;
+}
+
+.Singuppage h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.Singuppage form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+.Singuppage input {
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.Singuppage button {
+  padding: 0.8rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.Singuppage button:hover {
+  background-color: #0056b3;
+}
+.container {
+  width: 500px;
+  margin: 0 auto;
+  padding: 1rem;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid hsl(81, 100%, 50%);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.Homepage {
+  padding: 5rem;
+  max-height:fit-content ;
+  background-attachment: fixed;
+  text-align: center;
+  background-image: url(assest/pic1.webp);
+  background-size: cover;
+
+}
+.Homepage button {
+  margin: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  margin-top: 1rem;
+}
+
+.Homepage button:hover {
+  background-color: #0056b3;
+  font-size: 25px;
+}
